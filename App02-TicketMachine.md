@@ -58,6 +58,6 @@ Whenever you have an element of data that only has a limited range of values, an
 This concept is introduced in Chapter 6 of BlueJ
 
 ## Testing
-Required Testing[https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app02-ticketmachine/requiredtesting.txt]
+[Required Testing](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app02-ticketmachine/requiredtesting.txt)
 ## Evaluation
 *To be completed by the student*
