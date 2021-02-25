@@ -26,8 +26,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 50 - 59  = C
 * Marks 60 - 69  = B
 * Marks 70 - 100 = A
-## Design
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
 ## Testing
 [Requirements Testing](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app03-studentGrades/requirementstesting.txt) 
 ## Evaluation
