@@ -29,6 +29,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
 ## Testing
-[Requirements Testing](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app01-lab-classes/LabClassNewFeatures.txt) 
+[Requirements Testing](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app03-studentGrades/requirementstesting.txt) 
 ## Evaluation
-<em>To be replaced by the student</em>
+<em>Confindent in Apps ability to produce requirements requested, however, I believe there could be more validation checking module numbers when assigning a module to a course. I.e ensuring the only numbers you can enter are 1-4.</em>
