@@ -29,4 +29,8 @@ You must create a StockManager object that can be called stock, or manager.  The
 ## [Testing](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app04-products/testing.txt)
 
 ## Evaluation
->
+Few issues to be fixed:
+
+1. Shouldn't be able to deliver a product that does not exist
+2. Removing the product
+3. Indentify the product name in sell products including units before and after sale.
