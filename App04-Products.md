@@ -33,5 +33,4 @@ Few issues to be fixed:
 
 1. Shouldn't be able to deliver a product that does not exist
 2. Removing the product
-3. Identify the product name in sell products including units before and after sale
-4. Uncertain on correct use of demo class
+3. Uncertain on correct use of demo class
