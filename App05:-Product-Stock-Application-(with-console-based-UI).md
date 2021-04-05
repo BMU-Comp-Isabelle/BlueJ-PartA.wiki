@@ -8,7 +8,7 @@ The **InputReader** class is there to assist simple user input in the terminal w
 
 ## Requirements
 ### Feature Stage 1 - User Output   
-The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
+The application should be a standard Java Application with a **Program** class and a main() method that can be used without creating a Program object.
 The main() method in the Program class should create a **StockApp** which can print out a simple heading with the name of the application and the author name (you).  It should look something like what is shown below   
 
 ![Program Heading](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app05-stock/Application%20Heading.png)   
@@ -34,12 +34,6 @@ Once the basic menu is working then extend the menu to offer the following addit
 ![UML: Use Case Diagram](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/1db7473638f84ab2552e6747bcaf1aa0a1c71ce7/app05-stock/Screenshot%202021-04-02%20at%2010.30.44.png)
 
 ### UML: Class Diagram (10 marks)
-#### Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
-
-Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
-
-*The student must replace this UML diagram with their own class diagram!*
 
 ![UML: Class Diagram](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app05-stock/Class%20Diagram.png)   
 ## Testing
