@@ -71,11 +71,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *txt files displaying testing.*   
 
-[Tests 1 to 7.txt]()
+[Tests 1 to 7.txt](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app05-stock/app05%201-7.txt)
    
-[Tests 8 to 13.txt]()
+[Tests 8 to 13.txt](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app05-stock/app05%208-13.txt)
 
-[Tests 14 to 19.txt]()  
+[Tests 14 to 19.txt](https://github.com/BMU-Comp-Isabelle/BlueJ-PartA/blob/master/app05-stock/app05%2014-19.txt)  
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
