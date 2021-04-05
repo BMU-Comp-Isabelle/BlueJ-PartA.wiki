@@ -70,8 +70,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
-
-*Rename should have been added, and rename with a blank name*
+| 17 | Rename Product<br/>(blank name) | id = 114 | Error message |  | |
+| 17 | Rename Product | id = 114 | Product renamed |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
