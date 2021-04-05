@@ -80,8 +80,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 * Have a much more dynamic and automated user interface to allow users to access multiple bits of information at once
-* Be able to see stock levels WHILST adding to basket
 * Having a basket to be able to add things to
+* Be able to see stock levels WHILST adding to basket
 * Adding temporary memory storage to remember items added as to be able to add a multitude of different items
 * Confirmations such as "Are you sure you want to buy this item?" to ensure the user does not accidentally buy unwanted items whilst browsing
 
