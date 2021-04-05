@@ -7,8 +7,6 @@ This application uses the **StockManager** and **Product** classes from App04 an
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
-
 ## Requirements
 ### Feature Stage 1 - User Output   
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
@@ -73,12 +71,14 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *txt files displaying testing.*   
 
-[Tests 1 to 7.txt]()   
+[Tests 1 to 7.txt]()
+   
 [Tests 8 to 13.txt]()
+
 [Tests 14 to 19.txt]()  
 
 ## Evaluation (10  Marks)
-*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
+*Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 * Feature 1
 * Feature 2
 * Feature 3
