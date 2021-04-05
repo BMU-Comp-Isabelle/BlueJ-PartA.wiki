@@ -67,7 +67,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Products sold | Error message<br/><br/>"WARNING: Could only sell 6 instead of 10 as we did not have enough stock<br/>Samsung Galaxy S20 units sold: 6<br/>
 Stock update: 112: Samsung Galaxy S20 stock level: 0" |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error message successful | Sold 1 just to repeat previous error message |   
-| 16 | Search Product | name = "Samsung" | 2 Products Listed | Products listed | 2 Products listed as two Samsungs remained |
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | Products listed | 2 Products listed as two Samsungs remained |
 | 17 | Low Stock | amount = 2 | 3 Products Listed | 5 Products listed | 5 Products remain with stock between 0-5 (low stock) |
 | 18 | Rename Product<br/>(blank name) | id = 114 | Error message | Error message successful | |
 | 19 | Rename Product | id = 114<br/>Apple iPhone X | Product renamed | Product renamed | |
