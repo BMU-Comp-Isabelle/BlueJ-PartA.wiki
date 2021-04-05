@@ -71,7 +71,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 18 | Rename Product<br/>(blank name) | id = 114 | Error message | Error message successful | |
 | 19 | Rename Product | id = 114<br/>Apple iPhone X | Product renamed | Product renamed | |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
+*txt files displaying testing.*   
 
 [Tests 1 to 7.txt]()   
 [Tests 8 to 13.txt]()
