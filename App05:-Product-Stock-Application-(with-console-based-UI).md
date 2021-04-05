@@ -1,5 +1,3 @@
-## Hi Nick - In case you haven't seen my email yet, I wanted to ask for a little more time on this Application as it's taken me a while to get it to where it is (functional but without enough validation and my search/query function is not working). Whilst I have uploaded my UML, I haven't done the product testing nor the paradigm. I am writing this on 02/04/2021 and would love to get a chance to complete it properly (I hope you know this isn't out of laziness but it takes me a long time to wrap my head around Java). If possible can I extend the full submission to 06/04/2021. Thanks
-
 # App05: Product Stock Application (with console based UI)
 *Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/NicholasDay1992/BNU-CO452-S2-BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
 ## Description
@@ -54,12 +52,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Product Added | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Product Added | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | |
+| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "New Product" | Error Message |  | Error message successful - however no opportunity to resolve with a different ID without restarting "Add Product"  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error Mesage | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
@@ -70,13 +68,14 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
-| 17 | Rename Product<br/>(blank name) | id = 114 | Error message |  | |
-| 17 | Rename Product | id = 114<br/>Apple iPhone X | Product renamed |  | |
+| 18 | Rename Product<br/>(blank name) | id = 114 | Error message |  | |
+| 19 | Rename Product | id = 114<br/>Apple iPhone X | Product renamed |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 8 to 13.txt]()
+[Tests 14 to 19.txt]()  
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
