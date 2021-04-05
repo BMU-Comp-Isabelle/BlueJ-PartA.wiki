@@ -71,7 +71,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 | 17 | Rename Product<br/>(blank name) | id = 114 | Error message |  | |
-| 17 | Rename Product | id = 114 | Product renamed |  | |
+| 17 | Rename Product | id = 114<br/>Apple iPhone X | Product renamed |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
